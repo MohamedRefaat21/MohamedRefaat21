@@ -18,7 +18,7 @@ Interpersonal skills, commitment, and work ethic are three factors describing me
 ![Border Separator](./assests/borderseperator.gif)
 
 ### 💼 Current Work
-I am currently working as a Software Engineer at Trusted-IT
+I am currently working as a Software Engineer at 2P Perfect Presentation
 
 ![Border Separator](./assests/borderseperator.gif)
 
